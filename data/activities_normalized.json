@@ -9839,5 +9839,18 @@
     "start_date_local": "2026-11-25T08:39:36Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 8063.4,
+    "elevation_gain": 66.0,
+    "id": "21156480517",
+    "moving_time": 2553.0,
+    "name": "Post Thanksgiving Hangover",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T11:15:05Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

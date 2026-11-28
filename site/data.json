@@ -6812,6 +6812,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21120204256",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 11,
+      "name": "Post Thanksgiving Hangover",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21156480517",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13378,6 +13387,15 @@
           "distance": 6450.2,
           "elevation_gain": 39.0,
           "moving_time": 2516.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21156480517"
+          ],
+          "count": 1,
+          "distance": 8063.4,
+          "elevation_gain": 66.0,
+          "moving_time": 2553.0
         }
       },
       "Snowboard": {
@@ -13569,7 +13587,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:17:36.509076+00:00",
+  "generated_at": "2026-11-28T22:03:25.201783+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/87033848",
   "repo": "danrust/git-sweaty",
