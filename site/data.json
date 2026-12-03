@@ -6821,6 +6821,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21156480517",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 8,
+      "name": "Boppin around",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21204365459",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13396,6 +13405,15 @@
           "distance": 8063.4,
           "elevation_gain": 66.0,
           "moving_time": 2553.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21204365459"
+          ],
+          "count": 1,
+          "distance": 8062.9,
+          "elevation_gain": 96.0,
+          "moving_time": 2800.0
         }
       },
       "Snowboard": {
@@ -13587,7 +13605,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:58:09.026461+00:00",
+  "generated_at": "2026-12-03T17:05:09.969687+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/87033848",
   "repo": "danrust/git-sweaty",

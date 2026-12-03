@@ -9852,5 +9852,18 @@
     "start_date_local": "2026-11-28T11:15:05Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 8062.9,
+    "elevation_gain": 96.0,
+    "id": "21204365459",
+    "moving_time": 2800.0,
+    "name": "Boppin around",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T08:33:57Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
