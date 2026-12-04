@@ -6830,6 +6830,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21204365459",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 9,
+      "name": "Dash & Dine: Rae\u2019s Diner",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21217269915",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 11,
+      "name": "Lunch Hike",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21230541586",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12243,6 +12261,15 @@
           "distance": 4107.8,
           "elevation_gain": 147.0,
           "moving_time": 3830.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21230541586"
+          ],
+          "count": 1,
+          "distance": 10663.6,
+          "elevation_gain": 414.0,
+          "moving_time": 7590.0
         }
       },
       "PhysicalTherapy": {
@@ -13414,6 +13441,15 @@
           "distance": 8062.9,
           "elevation_gain": 96.0,
           "moving_time": 2800.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21217269915"
+          ],
+          "count": 1,
+          "distance": 8067.4,
+          "elevation_gain": 33.0,
+          "moving_time": 2748.0
         }
       },
       "Snowboard": {
@@ -13605,7 +13641,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T17:05:09.969687+00:00",
+  "generated_at": "2026-12-04T22:23:00.698355+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/87033848",
   "repo": "danrust/git-sweaty",
