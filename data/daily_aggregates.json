@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:17:04.239066+00:00",
+  "generated_at": "2026-12-08T04:04:02.325541+00:00",
   "years": {
     "2021": {
       "Ride": {
@@ -5420,6 +5420,15 @@
           "distance": 10663.6,
           "elevation_gain": 414.0,
           "moving_time": 7590.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21255284292"
+          ],
+          "count": 1,
+          "distance": 10553.9,
+          "elevation_gain": 426.0,
+          "moving_time": 8448.0
         }
       },
       "PhysicalTherapy": {

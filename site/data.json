@@ -6857,6 +6857,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21252970126",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 11,
+      "name": "Lunch Hike",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21255284292",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12279,6 +12288,15 @@
           "distance": 10663.6,
           "elevation_gain": 414.0,
           "moving_time": 7590.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21255284292"
+          ],
+          "count": 1,
+          "distance": 10553.9,
+          "elevation_gain": 426.0,
+          "moving_time": 8448.0
         }
       },
       "PhysicalTherapy": {
@@ -13659,7 +13677,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:17:04.248390+00:00",
+  "generated_at": "2026-12-08T04:04:02.339923+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/87033848",
   "repo": "danrust/git-sweaty",
