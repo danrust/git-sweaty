@@ -9969,5 +9969,18 @@
     "start_date_local": "2026-12-18T11:58:57Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 9658.8,
+    "elevation_gain": 60.0,
+    "id": "21399878239",
+    "moving_time": 3506.0,
+    "name": "Dash and Dine: Tina\u2019s place",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T09:14:42Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
