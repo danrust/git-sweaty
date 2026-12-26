@@ -6920,6 +6920,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21435250069",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 10,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21475865786",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13594,6 +13603,15 @@
           "distance": 8064.4,
           "elevation_gain": 69.0,
           "moving_time": 2920.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21475865786"
+          ],
+          "count": 1,
+          "distance": 10425.2,
+          "elevation_gain": 81.0,
+          "moving_time": 3476.0
         }
       },
       "Snowboard": {
@@ -13785,7 +13803,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:27:04.536662+00:00",
+  "generated_at": "2026-12-26T19:18:32.402134+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/87033848",
   "repo": "danrust/git-sweaty",
