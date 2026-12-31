@@ -10034,5 +10034,18 @@
     "start_date_local": "2026-12-29T16:40:29Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 9667.6,
+    "elevation_gain": 44.0,
+    "id": "21538693655",
+    "moving_time": 3428.0,
+    "name": "2026 rocked",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T14:27:56Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
